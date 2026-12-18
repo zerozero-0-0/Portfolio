@@ -2,7 +2,7 @@
 
 私のポートフォリオです。順次更新予定です。
 
-リンク : https://portfolio.zrzr.workers.dev/
+リンク : https://portfolio.zrzr.stream/
 
 Cloudflare Workersにデプロイしています。
 
